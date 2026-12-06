@@ -10,8 +10,8 @@ The free API stack behind the NextXus Federation, documented with links. It expl
 
 ## Live
 
-https://keywebco.github.io/nextxus-research-hub/
+https://next-xus.net/nextxus-research-hub/
 
 ---
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
